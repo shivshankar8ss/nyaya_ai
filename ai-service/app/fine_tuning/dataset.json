@@ -1,0 +1,346 @@
+[
+  {
+    "instruction": "Explain the grounds for divorce under the Hindu Marriage Act.",
+    "output": "Answer:\nThe Hindu Marriage Act provides specific legal grounds for seeking a decree of divorce.\n\nLegal Provision:\nSection 13 of the Hindu Marriage Act, 1955.\n\nKey Grounds:\n1. Adultery: Voluntary sexual intercourse with another person.\n2. Cruelty: Mental or physical harm making living together impossible.\n3. Desertion: Abandoning the spouse for at least 2 years.\n4. Conversion: Ceasing to be a Hindu.\n5. Unsoundness of Mind: Incurable mental disorder.\n\nConclusion:\nDivorce can be obtained through mutual consent or on specific fault-based grounds as defined by law."
+  },
+  {
+    "instruction": "What is Section 138 of the Negotiable Instruments Act?",
+    "output": "Answer:\nSection 138 deals with the criminal liability of a person whose cheque is dishonored due to insufficient funds.\n\nLegal Provision:\nNegotiable Instruments Act, 1881 – Section 138.\n\nKey Conditions:\n1. Cheque presented within validity period.\n2. Dishonor due to 'insufficient funds' or 'exceeds arrangement'.\n3. Statutory notice sent to the drawer within 30 days of dishonor.\n4. Failure to pay within 15 days of notice receipt.\n\nPenalty:\nImprisonment up to 2 years, or fine up to twice the cheque amount, or both.\n\nConclusion:\nSection 138 is a quasi-criminal provision designed to ensure the credibility of banking transactions."
+  },
+  {
+    "instruction": "Explain the concept of 'Anticipatory Bail'.",
+    "output": "Answer:\nAnticipatory bail is a direction to release a person on bail even before they are arrested.\n\nLegal Provision:\nSection 438 of the Code of Criminal Procedure (CrPC) / Section 482 of BNSS.\n\nKey Features:\n1. Applied for when a person apprehends arrest for a non-bailable offence.\n2. Granted by the Sessions Court or High Court.\n3. Prevents arbitrary arrest and protects personal liberty.\n\nConclusion:\nIt serves as a safeguard against false accusations or politically motivated arrests."
+  },
+  {
+    "instruction": "What are the rights of a consumer under the Consumer Protection Act?",
+    "output": "Answer:\nThe Act protects consumers against unfair trade practices and defective goods.\n\nLegal Provision:\nConsumer Protection Act, 2019.\n\nKey Rights:\n1. Right to Safety: Protection against hazardous goods.\n2. Right to be Informed: Information about quality, quantity, and price.\n3. Right to Choose: Access to a variety of goods at competitive prices.\n4. Right to be Heard: Assurance that consumer interests will receive due consideration.\n5. Right to Redressal: Seeking relief against unfair trade practices.\n\nConclusion:\nConsumers can file complaints in District, State, or National Commissions based on the valuation of the claim."
+  },
+  {
+    "instruction": "Define 'Cognizable Offence'.",
+    "output": "Answer:\nA cognizable offence is one where the police have the authority to arrest without a warrant.\n\nLegal Provision:\nSection 2(c) of CrPC.\n\nKey Features:\n1. Serious crimes (e.g., Murder, Rape, Theft).\n2. Police can start investigation without a Magistrate's order.\n3. Duty to register an FIR immediately.\n\nConclusion:\nCognizable offences are considered more severe and harmful to society at large."
+  },
+  {
+    "instruction": "Explain Section 144 of the CrPC.",
+    "output": "Answer:\nSection 144 empowers executive magistrates to issue orders to prevent urgent cases of nuisance or apprehended danger.\n\nLegal Provision:\nSection 144 of the Code of Criminal Procedure.\n\nKey Powers:\n1. Restricting public assembly (usually 4 or more people).\n2. Temporary suspension of internet services (in some contexts).\n3. Duration: Valid for 2 months, extendable up to 6 months by the State Government.\n\nConclusion:\nIt is a preventive measure used to maintain public peace and tranquility."
+  },
+  {
+    "instruction": "What is the 'Doctrine of Basic Structure'?",
+    "output": "Answer:\nThe Doctrine of Basic Structure limits the power of Parliament to amend the Constitution.\n\nLegal Milestone:\nKesavananda Bharati v. State of Kerala (1973).\n\nCore Elements:\n1. Supremacy of the Constitution.\n2. Separation of Powers.\n3. Secularism and Federalism.\n4. Judicial Review.\n\nConclusion:\nParliament can amend the Constitution but cannot destroy its fundamental identity."
+  },
+  {
+    "instruction": "Explain the punishment for Cyber Terrorism under the IT Act.",
+    "output": "Answer:\nCyber Terrorism involves using computer resources to threaten the unity, integrity, or security of a nation.\n\nLegal Provision:\nSection 66F of the Information Technology Act, 2000.\n\nKey Actions:\n1. Unauthorized access to restricted data.\n2. Spreading computer contaminants to cause death or injury.\n3. Disrupting essential services.\n\nPenalty:\nLife Imprisonment.\n\nConclusion:\nSection 66F is one of the most stringent provisions in Indian cyber law."
+  },
+  {
+    "instruction": "What is the 'Minimum Wage' requirement in India?",
+    "output": "Answer:\nMinimum wage is the lowest remuneration that employers can legally pay their workers.\n\nLegal Provision:\nMinimum Wages Act, 1948 (now under the Code on Wages, 2019).\n\nKey Principles:\n1. Wages must cover basic needs (food, clothing, shelter).\n2. Set by both Central and State Governments for scheduled employments.\n3. Non-payment is a punishable offence.\n\nConclusion:\nThe law ensures workers are not exploited due to their lack of bargaining power."
+  },
+  {
+    "instruction": "Define 'Power of Attorney' (PoA).",
+    "output": "Answer:\nA Power of Attorney is a legal document that allows one person to act on behalf of another.\n\nLegal Provision:\nPowers of Attorney Act, 1882.\n\nTypes:\n1. General PoA: Gives broad powers for multiple transactions.\n2. Special PoA: Restricted to a specific act (e.g., selling a specific property).\n\nConclusion:\nA PoA must be signed and, in cases of property, registered to be legally binding."
+  },
+  {
+    "instruction": "What is the difference between Theft and Robbery under IPC?",
+    "output": "Answer:\nTheft and Robbery differ primarily in the degree of violence or threat involved.\n\nLegal Provisions:\nTheft (Section 378 IPC), Robbery (Section 390 IPC).\n\nKey Differences:\n1. Theft: Moving movable property out of possession without consent.\n2. Robbery: Theft becomes robbery if the offender causes death, hurt, or wrongful restraint (or fear of these) while committing it.\n\nConclusion:\nRobbery is an aggravated form of theft involving immediate physical danger."
+  },
+  {
+    "instruction": "What is a 'Non-Disclosure Agreement' (NDA)?",
+    "output": "Answer:\nAn NDA is a contract where parties agree not to disclose confidential information shared during their relationship.\n\nLegal Context:\nIndian Contract Act, 1872.\n\nKey Clauses:\n1. Definition of Confidential Information.\n2. Duration of the obligation.\n3. Exclusions (information already in the public domain).\n4. Remedies for breach (Injunctions/Damages).\n\nConclusion:\nNDAs are essential for protecting trade secrets and intellectual property during business negotiations."
+  },
+  {
+    "instruction": "Explain Section 304B of the IPC.",
+    "output": "Answer:\nSection 304B deals with 'Dowry Death', specifically involving the death of a woman within seven years of marriage.\n\nLegal Provision:\nIndian Penal Code – Section 304B.\n\nKey Conditions:\n1. Death by burns, bodily injury, or unnatural circumstances.\n2. Occurring within 7 years of marriage.\n3. Evidence of cruelty or harassment related to dowry demands shortly before death.\n\nPenalty:\nMinimum 7 years imprisonment, extendable to life.\n\nConclusion:\nThis section creates a legal presumption against the husband/relatives in cases of unnatural death following dowry demands."
+  },
+  {
+    "instruction": "What is the 'Real Estate Regulatory Act' (RERA)?",
+    "output": "Answer:\nRERA aims to protect home-buyers and boost investments in the real estate industry.\n\nLegal Provision:\nReal Estate (Regulation and Development) Act, 2016.\n\nKey Features:\n1. Mandatory registration of projects.\n2. 70% of funds must be kept in a separate escrow account.\n3. Right to compensation for delays in possession.\n\nConclusion:\nRERA brings transparency and accountability to the real estate sector."
+  },
+  {
+    "instruction": "Explain the concept of 'Equal Pay for Equal Work'.",
+    "output": "Answer:\nThis principle ensures that there is no discrimination in wages based on gender for the same or similar work.\n\nLegal Provision:\nEqual Remuneration Act, 1976 / Article 39(d) of the Constitution.\n\nScope:\nEmployers cannot pay men more than women for performing the same duties.\n\nConclusion:\nIt is a fundamental aspect of labor dignity and gender equality in the workplace."
+  },
+  {
+    "instruction": "What is 'Summary Suit' under CPC?",
+    "output": "Answer:\nA summary suit is a fast-track legal proceeding for recovery of money without a full-length trial.\n\nLegal Provision:\nOrder XXXVII of the Code of Civil Procedure (CPC).\n\nApplicability:\n1. Bills of exchange, hundis, or promissory notes.\n2. Written contracts for a liquidated sum of money.\n\nProcedure:\nThe defendant must obtain 'leave to defend' from the court, otherwise, the plaintiff's claim is deemed admitted.\n\nConclusion:\nIt is an efficient remedy for debt recovery where the defense is likely to be frivolous."
+  },
+  {
+    "instruction": "Define 'GIFT' under the Transfer of Property Act.",
+    "output": "Answer:\nA gift is the transfer of existing movable or immovable property made voluntarily and without consideration.\n\nLegal Provision:\nSection 122 of the Transfer of Property Act, 1882.\n\nKey Elements:\n1. Donor (Giver) and Donee (Receiver).\n2. Acceptance by the donee during the donor's lifetime.\n3. Registration is mandatory for immovable property gifts.\n\nConclusion:\nOnce accepted and registered, a gift is generally irrevocable except in cases of fraud or mutual agreement."
+  },
+  {
+    "instruction": "What is the 'Right to Information' (RTI)?",
+    "output": "Answer:\nRTI allows citizens to request information from public authorities to ensure transparency.\n\nLegal Provision:\nRight to Information Act, 2005.\n\nProcess:\n1. Submit an application to the Public Information Officer (PIO).\n2. Information must be provided within 30 days (48 hours if it concerns life/liberty).\n\nConclusion:\nRTI is a powerful tool for holding the government accountable."
+  },
+  {
+    "instruction": "What is an 'Injunction'?",
+    "output": "Answer:\nAn injunction is a court order requiring a person to do or cease doing a specific action.\n\nLegal Provision:\nSpecific Relief Act, 1963.\n\nTypes:\n1. Temporary Injunction: Issued during a pending case.\n2. Perpetual Injunction: Part of the final judgment.\n3. Mandatory Injunction: Commands a positive act.\n\nConclusion:\nInjunctions are equitable remedies used to prevent irreparable harm."
+  },
+  {
+    "instruction": "Explain the 'Probate' of a Will.",
+    "output": "Answer:\nProbate is the official proof of a Will, certified by a competent court.\n\nLegal Provision:\nIndian Succession Act, 1925.\n\nKey Function:\n1. Validates the executor's authority.\n2. Confirms the Will was the last valid testament of the deceased.\n3. Essential in some jurisdictions (like Kolkata, Mumbai, Chennai) for property transfer.\n\nConclusion:\nProbate ensures that the assets of the deceased are distributed according to their true wishes."
+  },
+{
+    "instruction": "Explain Section 69 of the Bharatiya Nyaya Sanhita (BNS).",
+    "output": "Answer:\nSection 69 BNS penalizes sexual intercourse by deceitful means or making false promises to marry.\n\nLegal Provision:\nBharatiya Nyaya Sanhita – Section 69.\n\nKey Conditions:\n1. Deceitful means (false promise of promotion, employment, etc.).\n2. Marrying while suppressing identity.\n3. Consent obtained through such deceit.\n\nPenalty:\nImprisonment up to 10 years and fine.\n\nConclusion:\nThis section specifically addresses 'love jihad' or 'promise to marry' cases with greater clarity than the old IPC."
+  },
+  {
+    "instruction": "What is 'Zero FIR' under BNSS?",
+    "output": "Answer:\nA Zero FIR allows any police station to register a complaint regardless of the jurisdiction where the crime occurred.\n\nLegal Provision:\nSection 173 of Bharatiya Nagarik Suraksha Sanhita (BNSS).\n\nProcedure:\n1. Information of a cognizable offence is given to a police station.\n2. The station records it and assigns '0' as the FIR number.\n3. It is later transferred to the relevant jurisdictional station.\n\nConclusion:\nZero FIR ensures immediate legal action, especially in crimes against women and children."
+  },
+{
+    "instruction": "What is the Digital Personal Data Protection Act?",
+    "output": "Answer:\nThe DPDP Act regulates how entities process the personal data of Indian citizens.\n\nLegal Provision:\nDigital Personal Data Protection Act, 2023.\n\nKey Principles:\n1. Notice and Consent: Users must be informed about data usage.\n2. Data Fiduciary: The entity deciding the purpose of data processing.\n3. Data Principal: The individual to whom the data belongs.\n\nPenalty:\nFines up to ₹250 crore for data breaches.\n\nConclusion:\nIt establishes a framework for data privacy and individual rights in the digital age."
+  },
+{
+    "instruction": "Explain 'Lifting the Corporate Veil'.",
+    "output": "Answer:\nThis is a judicial act where the court ignores the separate legal entity of a company to hold shareholders/directors liable.\n\nLegal Context:\nCompanies Act, 2013.\n\nGrounds:\n1. Prevention of fraud or improper conduct.\n2. Determination of the real character of the company.\n3. Evasion of taxes.\n\nConclusion:\nWhile a company is a separate person, the law won't let it be used as a shield for illegalities."
+  },
+  {
+    "instruction": "What is an 'One Person Company' (OPC)?",
+    "output": "Answer:\nAn OPC is a company that has only one person as a member/shareholder.\n\nLegal Provision:\nSection 2(62) of the Companies Act, 2013.\n\nKey Features:\n1. Separate legal entity.\n2. Limited liability.\n3. Mandatory nomination of another person to take over in case of death.\n\nConclusion:\nOPC allows solo entrepreneurs to enjoy the benefits of a corporate structure."
+  },
+{
+    "instruction": "Explain 'Mutual Consent Divorce' under the Special Marriage Act.",
+    "output": "Answer:\nCouples married under the Special Marriage Act can seek divorce jointly if they cannot live together.\n\nLegal Provision:\nSection 28 of the Special Marriage Act, 1954.\n\nKey Requirements:\n1. Living separately for 1 year or more.\n2. Mutual agreement to dissolve the marriage.\n3. A cooling-off period of 6 to 18 months.\n\nConclusion:\nIt provides a civilized and non-adversarial way to end a marriage."
+  },
+{
+    "instruction": "What is Section 69 of the Bharatiya Nyaya Sanhita (BNS)?",
+    "output": "Answer:\nSection 69 BNS penalizes sexual intercourse by deceitful means or making false promises to marry.\n\nLegal Provision:\nBharatiya Nyaya Sanhita (BNS) – Section 69 (Replaces parts of IPC 375/417).\n\nKey Conditions:\n1. Intercourse by 'deceitful means' (false promise of employment, promotion, etc.).\n2. Marrying while suppressing one's true identity.\n3. Inducing consent through a false promise of marriage with no intention of fulfilling it.\n\nPenalty:\nImprisonment up to 10 years and fine.\n\nConclusion:\nBNS Section 69 creates a specific, standalone offence for 'promise to marry' cases, providing more clarity than the old IPC."
+  },
+  {
+    "instruction": "Explain the concept of 'Zero FIR' under BNSS.",
+    "output": "Answer:\nA Zero FIR allows any police station to register a complaint regardless of the jurisdiction where the crime occurred.\n\nLegal Provision:\nBharatiya Nagarik Suraksha Sanhita (BNSS) – Section 173 (replaces CrPC 154).\n\nProcedure:\n1. Victim approaches the nearest police station (anywhere in India).\n2. Police MUST register the FIR regardless of jurisdiction.\n3. FIR is assigned number '0' and later transferred to the relevant station.\n\nConclusion:\nZero FIR is a vital tool for crimes against women and accidents, ensuring no delay in medical or legal aid."
+  },
+  {
+    "instruction": "What are the grounds for an 'Order of Injunction' under CPC?",
+    "output": "Answer:\nAn injunction is a preventive relief used to maintain status quo and prevent irreparable damage.\n\nLegal Provision:\nOrder 39, Rules 1 & 2 of the Code of Civil Procedure (CPC).\n\nConditions for Granting:\n1. Prima Facie Case: The plaintiff has a strong chance of winning.\n2. Irreparable Injury: Damage that cannot be compensated by money.\n3. Balance of Convenience: The inconvenience caused to the plaintiff if not granted is greater than to the defendant.\n\nConclusion:\nInjunctions are discretionary powers of the court used to protect property rights during litigation."
+  },
+  {
+    "instruction": "Explain Section 138 of the Negotiable Instruments Act regarding cheque bounce.",
+    "output": "Answer:\nSection 138 provides criminal punishment for a cheque that is returned unpaid due to insufficient funds.\n\nLegal Provision:\nNegotiable Instruments Act, 1881 – Section 138.\n\nKey Steps to File:\n1. Cheque dishonor due to 'Insufficient Funds'.\n2. Sending a Legal Notice within 30 days of dishonor.\n3. 15 days wait period for payment.\n4. File a complaint in court within 30 days after the wait period.\n\nPenalty:\nImprisonment up to 2 years or fine up to double the cheque amount.\n\nConclusion:\nIt is a quasi-criminal provision meant to protect the credibility of commercial transactions."
+  },
+  {
+    "instruction": "What is a 'Probate' of a Will?",
+    "output": "Answer:\nProbate is a legal certificate issued by a court that proves the validity of a Will.\n\nLegal Provision:\nIndian Succession Act, 1925 – Section 2(f).\n\nKey Features:\n1. It validates the executor’s right to manage the estate.\n2. Required in cities like Mumbai, Kolkata, and Chennai for immovable property.\n3. Becomes effective only after the death of the testator.\n\nConclusion:\nProbate is the official stamp of authenticity for a person's final wishes regarding their property."
+  },
+  {
+    "instruction": "Explain Section 438 of the CrPC (Anticipatory Bail).",
+    "output": "Answer:\nAnticipatory bail is a pre-arrest bail granted when a person fears they may be arrested for a non-bailable offence.\n\nLegal Provision:\nSection 438 CrPC (Now BNSS Section 482).\n\nFactors Considered:\n1. Nature and gravity of the accusation.\n2. Antecedents (criminal history) of the applicant.\n3. Possibility of the applicant fleeing from justice.\n\nConclusion:\nIt protects individuals from humiliation and harassment through malicious arrests."
+  },
+  {
+    "instruction": "What is the 'Right to Information' (RTI) process?",
+    "output": "Answer:\nRTI empowers citizens to seek information from public authorities to ensure transparency.\n\nLegal Provision:\nRight to Information Act, 2005.\n\nKey Timeline:\n1. Response must be provided within 30 days of application.\n2. If it concerns 'Life and Liberty', response must be provided within 48 hours.\n3. Appeals can be filed with the First Appellate Authority if info is denied.\n\nConclusion:\nRTI acts as a bridge between the government and the citizen to curb corruption."
+  },
+  {
+    "instruction": "Explain the 'Digital Personal Data Protection Act' (DPDP) 2023.",
+    "output": "Answer:\nThe DPDP Act 2023 governs the processing of digital personal data while balancing individual privacy and legal necessity.\n\nLegal Provision:\nDigital Personal Data Protection Act, 2023.\n\nRights of Individuals:\n1. Right to access information about data processing.\n2. Right to correction and erasure of data.\n3. Right to grievance redressal.\n\nConclusion:\nNon-compliance can lead to massive penalties (up to ₹250 crores), making it critical for tech companies."
+  },
+  {
+    "instruction": "Define 'Cognizable Offence' versus 'Non-Cognizable Offence'.",
+    "output": "Answer:\nOffences are categorized based on whether a police officer can arrest without a warrant.\n\nLegal Provision:\nSection 2(c) and 2(l) of CrPC (Now BNSS).\n\nComparison:\n1. Cognizable: Serious crimes (Murder, Theft). Police can arrest without warrant and start investigation immediately.\n2. Non-Cognizable: Less serious (Defamation). Police need a Magistrate's order to investigate or arrest.\n\nConclusion:\nCognizable offences require immediate state intervention to protect public order."
+  },
+  {
+    "instruction": "What is Section 144 of the CrPC?",
+    "output": "Answer:\nSection 144 empowers Executive Magistrates to issue orders in urgent cases of nuisance or apprehended danger.\n\nLegal Provision:\nSection 144 CrPC (Now BNSS Section 163).\n\nScope:\n1. Restricts assembly of 5 or more people.\n2. Can restrict movement or carry weapons.\n3. Usually valid for 2 months.\n\nConclusion:\nIt is a preventive measure to maintain public peace during protests or riots."
+  },
+  {
+    "instruction": "Explain Section 304B of the IPC (Dowry Death).",
+    "output": "Answer:\nSection 304B deals with the death of a woman caused by burns or bodily injury under unnatural circumstances related to dowry.\n\nLegal Provision:\nIPC 304B (Now BNS Section 80).\n\nConditions:\n1. Death occurs within 7 years of marriage.\n2. Evidence of cruelty/harassment by husband or relatives for dowry soon before death.\n\nPenalty:\nMinimum 7 years imprisonment, up to life imprisonment.\n\nConclusion:\nThis section creates a legal presumption of guilt against the husband if the conditions are met."
+  },
+  {
+    "instruction": "What are the rights of a consumer under the Consumer Protection Act 2019?",
+    "output": "Answer:\nThe Act protects consumers from unfair trade practices, defective goods, and deficient services.\n\nLegal Provision:\nConsumer Protection Act, 2019.\n\nKey Rights:\n1. Right to Safety against hazardous goods.\n2. Right to be Informed about quality/price.\n3. Right to Redressal against exploitation.\n4. E-filing of complaints via 'E-Daakhil'.\n\nConclusion:\nConsumers can now sue sellers at their own place of residence, making justice more accessible."
+  },
+  {
+    "instruction": "Explain 'Mutual Consent Divorce' under the Hindu Marriage Act.",
+    "output": "Answer:\nCouples can end a marriage peacefully if they have lived separately for a year and agree that they cannot live together.\n\nLegal Provision:\nSection 13B of the Hindu Marriage Act, 1955.\n\nProcess:\n1. First Motion: Filing the joint petition.\n2. Cooling-off Period: 6 to 18 months (can be waived by SC).\n3. Second Motion: Final decree of divorce.\n\nConclusion:\nIt is the fastest and least traumatic way to dissolve a Hindu marriage legally."
+  },
+  {
+    "instruction": "What is the 'Minimum Wage' requirement in India?",
+    "output": "Answer:\nEmployers are legally bound to pay a minimum wage set by the government to prevent worker exploitation.\n\nLegal Provision:\nMinimum Wages Act, 1948 (Merged into Code on Wages, 2019).\n\nKey Features:\n1. Fixed by state and central governments based on skill and region.\n2. Includes basic pay and dearness allowance.\n3. Violation leads to fines and imprisonment.\n\nConclusion:\nEnsuring minimum wages is part of the Directive Principles to provide workers with a dignified life."
+  },
+  {
+    "instruction": "Explain 'Adverse Possession' in property law.",
+    "output": "Answer:\nAdverse possession allows a person to claim ownership of land if they have occupied it openly and continuously for a long period.\n\nLegal Provision:\nLimitation Act, 1963.\n\nKey Conditions:\n1. 12 years of continuous, open, and hostile occupation against the true owner.\n2. For government land, the period is 30 years.\n\nConclusion:\nIf the true owner doesn't evict a squatter within 12 years, they lose their right to the property."
+  },
+  {
+    "instruction": "What is Section 499 of the IPC (Defamation)?",
+    "output": "Answer:\nDefamation involves making or publishing false statements to harm a person's reputation.\n\nLegal Provision:\nIPC 499 (Now BNS Section 356).\n\nTypes:\n1. Libel: Written/Published defamation.\n2. Slander: Spoken defamation.\n\nPenalty:\nSimple imprisonment up to 2 years, fine, or both.\n\nConclusion:\nWhile protecting reputation, the law includes exceptions for 'truth for public good'."
+  },
+  {
+    "instruction": "Explain the concept of 'Lifting the Corporate Veil'.",
+    "output": "Answer:\nCourts ignore the separate legal personality of a company to hold directors/shareholders personally liable for fraud.\n\nLegal Context:\nCompanies Act, 2013.\n\nWhen it Happens:\n1. To prevent fraud or improper conduct.\n2. Evasion of taxes.\n3. When the company is just a 'sham' for illegal acts.\n\nConclusion:\nIt ensures that the corporate structure is not used as a shield for criminal activity."
+  },
+  {
+    "instruction": "What is an 'Inter-Vivos' Transfer?",
+    "output": "Answer:\nAn Inter-Vivos transfer is a legal transfer of property made between living persons.\n\nLegal Provision:\nTransfer of Property Act, 1882.\n\nExamples:\n1. Sale Deeds.\n2. Gift Deeds.\n3. Lease Agreements.\n\nConclusion:\nUnlike a Will (which acts after death), Inter-Vivos transfers happen immediately during the lifetime of the parties."
+  },
+  {
+    "instruction": "Explain Section 125 of the CrPC regarding Maintenance.",
+    "output": "Answer:\nSection 125 provides a summary remedy for wives, children, and parents to claim financial support from a person with sufficient means.\n\nLegal Provision:\nSection 125 CrPC (Now BNSS Section 144).\n\nWho can Claim:\n1. Wife (who cannot maintain herself).\n2. Minor children (legitimate or illegitimate).\n3. Father or Mother.\n\nConclusion:\nIt is a social justice provision to prevent vagrancy and destitution."
+  },
+  {
+    "instruction": "What is a 'Power of Attorney' (PoA)?",
+    "output": "Answer:\nA PoA is a legal document delegating the authority to act on behalf of another person (the Principal).\n\nLegal Provision:\nPower of Attorney Act, 1882.\n\nTypes:\n1. General PoA: Wide powers (selling property, banking).\n2. Special PoA: Restricted to a single act (e.g., collecting a specific document).\n\nConclusion:\nPoAs must be registered for property transactions to be legally valid in India."
+  },
+{
+    "instruction": "What is Section 103 of the Bharatiya Nyaya Sanhita (BNS)?",
+    "output": "Answer:\nSection 103 BNS prescribes the punishment for murder, including a new provision for mob lynching.\n\nLegal Provision:\nBharatiya Nyaya Sanhita (BNS) – Section 103.\n\nKey Sub-sections:\n1. 103(1): Standard punishment for murder (Death or Life Imprisonment).\n2. 103(2): Specifically addresses murder by a group (5 or more) on grounds of race, caste, or community (Mob Lynching).\n\nPenalty:\nDeath penalty or life imprisonment and fine.\n\nConclusion:\nBNS 103(2) is a landmark addition that specifically criminalizes group-based hate killings."
+  },
+  {
+    "instruction": "Explain 'Fair Use' under the Copyright Act.",
+    "output": "Answer:\nFair Use allows the limited use of copyrighted material without the owner's permission for specific purposes.\n\nLegal Provision:\nSection 52 of the Copyright Act, 1957.\n\nPermissible Purposes:\n1. Private or personal use (research/study).\n2. Criticism or review.\n3. Reporting current events.\n4. Educational purposes (teaching in a classroom).\n\nConclusion:\nFair use balances the creator's rights with the public interest in information and education."
+  },
+  {
+    "instruction": "What is the POSH Act?",
+    "output": "Answer:\nThe POSH Act ensures a safe and secure environment for women at the workplace by preventing sexual harassment.\n\nLegal Provision:\nSexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013.\n\nKey Requirements:\n1. Mandatory 'Internal Committee' (IC) for organizations with 10+ employees.\n2. Time-bound redressal (Complaint within 3 months, Inquiry within 90 days).\n3. Protection against retaliation for the complainant.\n\nConclusion:\nNon-compliance can lead to cancellation of business licenses or heavy fines."
+  },
+  {
+    "instruction": "Explain the 'Polluter Pays Principle'.",
+    "output": "Answer:\nThis principle holds that those who produce pollution should bear the costs of managing it to prevent damage to human health or the environment.\n\nLegal Context:\nEnvironment Protection Act, 1986 & NGT Act, 2010.\n\nApplication:\n1. Liability for cleaning up the affected area.\n2. Compensation to victims of environmental hazards.\n3. Imposed by the National Green Tribunal (NGT).\n\nConclusion:\nIt shifts the burden of environmental damage from the government/public to the specific polluter."
+  },
+  {
+    "instruction": "What is a 'Caveat' in a civil court?",
+    "output": "Answer:\nA Caveat is a precautionary notice filed by an individual who fears that a legal action may be taken against them in court without their knowledge.\n\nLegal Provision:\nSection 148A of the Code of Civil Procedure (CPC).\n\nEffect:\n1. The court cannot pass an ex-parte order (order without hearing the caveator).\n2. The court must serve a notice to the caveator once the suit is filed.\n3. Valid for 90 days from the date of filing.\n\nConclusion:\nFiling a caveat ensures that you have a right to be heard before any stay order is granted against you."
+  },
+  {
+    "instruction": "Define 'Community Service' as a punishment under BNS.",
+    "output": "Answer:\nCommunity Service is a new form of punishment introduced to reform petty offenders instead of jail time.\n\nLegal Provision:\nSection 4(f) of the Bharatiya Nyaya Sanhita (BNS).\n\nApplicability:\n1. Small thefts (value less than ₹5,000).\n2. Misconduct in public by a drunken person.\n3. Defamation (in certain cases).\n\nConclusion:\nIt aims at restorative justice, allowing offenders to contribute to society while avoiding the stigma of prison."
+  },
+  {
+    "instruction": "What is the 'Maternity Benefit Act'?",
+    "output": "Answer:\nThe Act provides paid leave and other benefits to pregnant women employees.\n\nLegal Provision:\nMaternity Benefit (Amendment) Act, 2017.\n\nKey Benefits:\n1. 26 weeks of paid maternity leave (for the first two children).\n2. 'Work from home' option if the nature of work permits.\n3. Mandatory crèche facility for establishments with 50+ employees.\n\nConclusion:\nIt ensures that women do not have to choose between their career and motherhood."
+  },
+  {
+    "instruction": "Explain 'Quashing of FIR' under Section 482 CrPC.",
+    "output": "Answer:\nThe High Court has inherent powers to quash an FIR if it feels the legal process is being abused.\n\nLegal Provision:\nSection 482 CrPC (Now Section 528 BNSS).\n\nGrounds for Quashing:\n1. The complaint is purely civil in nature but filed as criminal.\n2. No offence is made out even if the allegations are accepted as true.\n3. The case is filed with malicious intent or for personal vendetta.\n\nConclusion:\nQuashing prevents unnecessary trial and protects the innocent from judicial harassment."
+  },
+  {
+    "instruction": "What is a 'Geographical Indication' (GI Tag)?",
+    "output": "Answer:\nA GI tag is used on products that have a specific geographical origin and possess qualities or a reputation due to that origin.\n\nLegal Provision:\nGeographical Indications of Goods (Registration and Protection) Act, 1999.\n\nExamples:\n1. Darjeeling Tea.\n2. Pashmina Shawls.\n3. Alphonso Mangoes.\n\nConclusion:\nGI registration prevents unauthorized use of the name and protects the interests of local producers."
+  },
+  {
+    "instruction": "Explain Section 113 of the BNS (Terrorist Act).",
+    "output": "Answer:\nThis section provides a clear definition of 'Terrorist Act' within the general criminal law of India for the first time.\n\nLegal Provision:\nBharatiya Nyaya Sanhita (BNS) – Section 113.\n\nDefinition:\nIncludes acts done with intent to threaten the unity, integrity, security, or economic security of India using explosives, firearms, or even hazardous substances.\n\nConclusion:\nIt allows police to charge individuals with terrorism under the BNS alongside the special UAPA law."
+  },
+  {
+    "instruction": "What is 'Writ of Habeas Corpus'?",
+    "output": "Answer:\nHabeas Corpus literally means 'to have the body'. It is a court order to produce a person who has been detained illegally.\n\nLegal Provision:\nArticle 32 (Supreme Court) and Article 226 (High Court) of the Constitution.\n\nPurpose:\nTo protect an individual from arbitrary arrest or illegal detention by the state or private individuals.\n\nConclusion:\nIt is the most powerful constitutional remedy for the protection of personal liberty."
+  },
+  {
+    "instruction": "Explain the 'Gratuity Act' eligibility.",
+    "output": "Answer:\nGratuity is a lump-sum payment made by an employer to an employee as a token of appreciation for their long-term service.\n\nLegal Provision:\nPayment of Gratuity Act, 1972.\n\nEligibility:\n1. The establishment must have 10+ employees.\n2. The employee must have completed at least 5 years of continuous service.\n\nConclusion:\nGratuity is a mandatory retirement benefit that provides financial security to workers."
+  },
+  {
+    "instruction": "What is Section 106 of the BNS (Hit and Run)?",
+    "output": "Answer:\nSection 106 deals with causing death by negligence, with specific focus on 'Hit and Run' cases.\n\nLegal Provision:\nBharatiya Nyaya Sanhita (BNS) – Section 106.\n\nKey Clause:\nIf a driver causes death by rash driving and escapes without reporting it to a police officer or magistrate immediately, the penalty is severe.\n\nPenalty:\nImprisonment up to 10 years and fine.\n\nConclusion:\nThis section aims to reduce road fatalities by encouraging drivers to report accidents and seek help for victims."
+  },
+  {
+    "instruction": "Define 'Insolvency' under the IBC.",
+    "output": "Answer:\nInsolvency is a state where an individual or company is unable to pay their outstanding debts.\n\nLegal Provision:\nInsolvency and Bankruptcy Code (IBC), 2016.\n\nProcess:\n1. Corporate Insolvency Resolution Process (CIRP).\n2. Appointment of a Resolution Professional (RP).\n3. Creditors' committee decides on a revival plan or liquidation.\n\nConclusion:\nIBC provides a time-bound process to resolve insolvency and maximize the value of assets."
+  },
+  {
+    "instruction": "What is the 'Public Liability Insurance Act'?",
+    "output": "Answer:\nThis Act provides for immediate relief to persons affected by accidents occurring while handling hazardous substances.\n\nLegal Provision:\nPublic Liability Insurance Act, 1991.\n\nKey Feature:\nEvery owner handling hazardous substances must take out an insurance policy to cover potential compensation claims on a 'No-Fault' basis.\n\nConclusion:\nIt ensures victims receive quick financial aid without having to prove the owner's negligence in court."
+  },
+  {
+    "instruction": "Explain 'Trade Secret' protection in India.",
+    "output": "Answer:\nUnlike patents or trademarks, there is no specific 'Trade Secret Act' in India; they are protected through contract and equity.\n\nLegal Context:\nIndian Contract Act, 1872 and Common Law.\n\nMechanism:\n1. Non-Disclosure Agreements (NDAs).\n2. Confidentiality clauses in employment contracts.\n3. Suits for 'Breach of Confidence'.\n\nConclusion:\nTrade secrets protect valuable business information (like the Coca-Cola formula) indefinitely, as long as the info remains secret."
+  },
+  {
+    "instruction": "What is Section 35(i) of the BNS (Organized Crime)?",
+    "output": "Answer:\nThis section introduces specific penalties for 'Organized Crime' including kidnapping, extortion, and cyber-crimes committed by a syndicate.\n\nLegal Provision:\nBharatiya Nyaya Sanhita (BNS) – Section 111.\n\nDefinition:\nAny continuing unlawful activity by a group of two or more persons, using violence, threat, or coercion for financial gain.\n\nPenalty:\nRanges from 5 years to life imprisonment/death, depending on whether death was caused.\n\nConclusion:\nIt brings Maharashtra's MCOCA-style toughness to the national level via the BNS."
+  },
+  {
+    "instruction": "Explain 'Inter-state Migrant Workmen Act'.",
+    "output": "Answer:\nThis Act regulates the employment of migrant workers and ensures their basic welfare and conditions of service.\n\nLegal Provision:\nInter-state Migrant Workmen Act, 1979 (now Code on Social Security, 2020).\n\nRights:\n1. Equal wages to local workers.\n2. Displacement allowance and journey allowance.\n3. Residential accommodation and medical facilities.\n\nConclusion:\nIt prevents the exploitation of poor laborers who move across state borders for work."
+  },
+  {
+    "instruction": "What is a 'Non-Bailable Offence'?",
+    "output": "Answer:\nIn a non-bailable offence, bail is not a matter of right; it is at the discretion of the court.\n\nLegal Provision:\nSection 2(a) CrPC (Now BNSS).\n\nExamples:\nMurder, Rape, Dowry Death, Kidnapping.\n\nProcedure:\nThe accused must apply to the court, and the judge decides based on the evidence and the risk of the accused fleeing.\n\nConclusion:\nSerious crimes are categorized as non-bailable to ensure the accused doesn't interfere with the trial or commit more crimes."
+  },
+  {
+    "instruction": "Explain 'Adoption' under the JJ Act vs HAMA.",
+    "output": "Answer:\nIndia has two main legal paths for adoption: one for Hindus and one for all religions.\n\nLegal Provisions:\n1. Hindu Adoptions and Maintenance Act (HAMA), 1956.\n2. Juvenile Justice (Care and Protection) Act, 2015.\n\nKey Difference:\nHAMA is a private act for Hindus, while the JJ Act is a secular process involving CARA (Central Adoption Resource Authority) registration.\n\nConclusion:\nAdoptions under the JJ Act are globally recognized and follow strict welfare-based guidelines."
+  },
+{
+    "instruction": "Explain the concept of 'Anticipatory Bail' under the BNSS.",
+    "output": "Answer:\nAnticipatory bail is a direction to release a person on bail even before an arrest is made in anticipation of accusation of a non-bailable offence.\n\nLegal Provision:\nSection 482 of Bharatiya Nagarik Suraksha Sanhita (BNSS) [Formerly Section 438 CrPC].\n\nKey Considerations:\n1. Nature and gravity of the accusation.\n2. Previous criminal record of the applicant.\n3. Possibility of the applicant fleeing from justice.\n\nConclusion:\nIt serves as a safeguard against arbitrary arrest and protects the personal liberty of a citizen."
+  },
+  {
+    "instruction": "What is the 'Writ of Mandamus'?",
+    "output": "Answer:\nMandamus is a judicial remedy in the form of an order from a superior court to any government subordinate court, corporation, or public authority, to do some specific duty which they are obliged under law to do.\n\nLegal Provision:\nConstitution of India – Article 32 (SC) and Article 226 (HC).\n\nGrounds:\n1. A legal right exists for the petitioner.\n2. A legal duty is imposed on the authority.\n3. The authority has failed to perform that duty.\n\nConclusion:\nIt ensures that public officials perform their duties and do not abuse their power through inaction."
+  },
+  {
+    "instruction": "Explain the 'Doctrine of Res Judicata'.",
+    "output": "Answer:\nRes Judicata prevents the same case from being litigated twice between the same parties once a final judgment has been delivered.\n\nLegal Provision:\nSection 11 of the Code of Civil Procedure (CPC).\n\nKey Elements:\n1. Same parties or their representatives.\n2. Same title or subject matter.\n3. The matter has been heard and finally decided by a competent court.\n\nConclusion:\nThis doctrine brings finality to litigation and prevents the harassment of defendants through multiple suits."
+  },
+  {
+    "instruction": "What are the rules regarding 'Dying Declaration'?",
+    "output": "Answer:\nA dying declaration is a statement made by a person who is dead, as to the cause of his death or as to any of the circumstances of the transaction which resulted in his death.\n\nLegal Provision:\nSection 26 of the Bharatiya Sakshya Adhiniyam (BSA) [Formerly Section 32 of Indian Evidence Act].\n\nAdmissibility:\n1. The person must have died after making the statement.\n2. It is admissible even if the person was not under expectation of death at the time.\n3. No oath or cross-examination is required.\n\nConclusion:\nIt is considered high-value evidence because of the principle 'a man will not meet his maker with a lie in his mouth'."
+  },
+  {
+    "instruction": "Explain the 'PCPNDT Act' regarding sex determination.",
+    "output": "Answer:\nThe PCPNDT Act prohibits the use of technology to determine the sex of a fetus to prevent female feticide.\n\nLegal Provision:\nPre-Conception and Pre-Natal Diagnostic Techniques Act, 1994.\n\nKey Prohibitions:\n1. No person shall conduct or help in conducting sex selection.\n2. No advertisement for sex determination is allowed.\n3. Mandatory registration of all ultrasound clinics.\n\nPenalty:\nImprisonment up to 3 years and fine for the first offence.\n\nConclusion:\nThis law is a critical social measure to balance the declining sex ratio in India."
+  },
+  {
+    "instruction": "What is 'Arbitration' and its advantages?",
+    "output": "Answer:\nArbitration is an Alternative Dispute Resolution (ADR) method where a dispute is submitted to an impartial third party (arbitrator) whose decision is binding.\n\nLegal Provision:\nArbitration and Conciliation Act, 1996.\n\nKey Benefits:\n1. Speed: Faster than traditional courts.\n2. Privacy: Proceedings are confidential.\n3. Expertise: Parties can choose an arbitrator with technical expertise in the subject matter.\n\nConclusion:\nArbitration is the preferred method for resolving international and domestic commercial disputes."
+  },
+  {
+    "instruction": "Explain the concept of 'Vesting' in Startup Employee Stock Options (ESOPs).",
+    "output": "Answer:\nVesting is the process by which an employee earns the right to own shares over a period of time rather than getting them all at once.\n\nLegal Context:\nCompanies Act, 2013 & SEBI Guidelines.\n\nKey Terms:\n1. Cliff: The minimum period (usually 1 year) before any vesting begins.\n2. Vesting Period: Total duration (usually 4 years) to fully earn the shares.\n3. Exercise: Buying the shares at a pre-fixed price after they have vested.\n\nConclusion:\nESOPs are used by startups to retain talent and align employee interests with company growth."
+  },
+  {
+    "instruction": "What is 'Force Majeure' in a contract?",
+    "output": "Answer:\nForce Majeure is a clause that excuses a party from performing its contractual obligations due to an extraordinary event beyond its control.\n\nLegal Provision:\nSection 56 of the Indian Contract Act, 1872 (Doctrine of Frustration).\n\nExamples:\n1. Acts of God (Floods, Earthquakes).\n2. Wars or Riots.\n3. Pandemics (e.g., COVID-19).\n\nConclusion:\nA party cannot be sued for breach if the non-performance was due to a valid Force Majeure event as defined in the contract."
+  },
+  {
+    "instruction": "Explain the 'Income Tax Appeal' hierarchy.",
+    "output": "Answer:\nIf a taxpayer is aggrieved by an order of an Assessing Officer, they can challenge it through a structured appeal process.\n\nHierarchy:\n1. Commissioner of Income Tax (Appeals).\n2. Income Tax Appellate Tribunal (ITAT).\n3. High Court (on substantial questions of law).\n4. Supreme Court.\n\nConclusion:\nThis multi-tier system ensures that tax assessments are fair and subject to judicial review."
+  },
+  {
+    "instruction": "What is the 'Motor Vehicles Act' provision for 'Good Samaritans'?",
+    "output": "Answer:\nA 'Good Samaritan' is a person who in good faith, voluntarily and without expectation of reward, renders emergency medical or non-medical care to a victim of a road accident.\n\nLegal Provision:\nSection 134A of the Motor Vehicles Act, 1988.\n\nProtections:\n1. Not liable for any civil or criminal action for injury or death of the victim.\n2. Cannot be forced to reveal their identity or address.\n3. Police cannot compel them to become a witness.\n\nConclusion:\nThis law encourages bystanders to help accident victims during the 'Golden Hour' without fear of legal complications."
+  },
+  {
+    "instruction": "Explain Section 124A of the IPC vs. the new BNS provision (Sedition).",
+    "output": "Answer:\nThe old 'Sedition' law (IPC 124A) has been replaced by a provision that focuses on 'Acts endangering sovereignty, unity, and integrity of India'.\n\nLegal Provision:\nSection 152 of the Bharatiya Nyaya Sanhita (BNS).\n\nKey Change:\nThe word 'Sedition' is not used. It now criminalizes acts that excite secession, armed rebellion, or subversive activities.\n\nPenalty:\nLife imprisonment or imprisonment up to 7 years and fine.\n\nConclusion:\nThe new law narrows the scope to actual threats to the state's integrity rather than just 'disaffection' against the government."
+  },
+  {
+    "instruction": "What is 'Mediation' under the Mediation Act 2023?",
+    "output": "Answer:\nMediation is a voluntary process where a neutral third party helps disputing parties reach a mutually acceptable agreement.\n\nLegal Provision:\nMediation Act, 2023.\n\nKey Features:\n1. Pre-litigation mediation is encouraged for civil and commercial disputes.\n2. Mediation settlements have the same status as a court decree.\n3. Time-bound: Must be completed within 120 days.\n\nConclusion:\nIt reduces the burden on courts by facilitating amicable settlements outside the formal litigation system."
+  },
+  {
+    "instruction": "Define 'Euthanasia' laws in India.",
+    "output": "Answer:\nIndia allows 'Passive Euthanasia' under strict judicial guidelines, meaning the withdrawal of life support for terminally ill patients in a permanent vegetative state.\n\nLegal Authority:\nCommon Cause v. Union of India (2018) Supreme Court judgment.\n\nTypes:\n1. Passive Euthanasia: Legal (withdrawing treatment).\n2. Active Euthanasia: Illegal (administering lethal substances).\n3. Living Will: A person can document in advance their wish not to be kept on life support.\n\nConclusion:\nThe law recognizes the 'Right to Die with Dignity' as a part of the Right to Life under Article 21."
+  },
+  {
+    "instruction": "What is the 'SARFAESI Act'?",
+    "output": "Answer:\nThe SARFAESI Act allows banks and financial institutions to auction residential or commercial properties to recover loans without the intervention of a court.\n\nLegal Provision:\nSecuritisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002.\n\nProcess:\n1. Loan is classified as a Non-Performing Asset (NPA).\n2. Bank issues a 60-day notice to the borrower.\n3. If unpaid, the bank can take possession of the collateral.\n\nConclusion:\nIt provides banks with a fast-track method for debt recovery, ensuring liquidity in the banking system."
+  },
+  {
+    "instruction": "Explain the 'Law of Torts' in India.",
+    "output": "Answer:\nA Tort is a civil wrong (other than breach of contract) for which the court provides a remedy in the form of unliquidated damages.\n\nKey Principles:\n1. Negligence: Failure to take reasonable care.\n2. Strict Liability: Liability even without fault (e.g., hazardous industries).\n3. Vicarious Liability: An employer being liable for the acts of an employee.\n\nConclusion:\nTort law is largely uncodified in India and is based on common law principles of justice, equity, and good conscience."
+  },
+  {
+    "instruction": "What is the 'Carriage by Air Act'?",
+    "output": "Answer:\nThis Act governs the liability of airlines in case of death or injury to passengers, or loss/damage to baggage and cargo.\n\nLegal Provision:\nCarriage by Air Act, 1972 (based on Montreal Convention).\n\nLiability Limits:\n1. Airlines are liable for proven damages up to a certain limit (measured in Special Drawing Rights/SDRs).\n2. Strict liability for death or bodily injury occurring on board the aircraft.\n\nConclusion:\nIt ensures international uniformity in the compensation provided to air travelers."
+  },
+  {
+    "instruction": "Explain 'Stamp Duty' and its importance.",
+    "output": "Answer:\nStamp Duty is a tax levied by the government on legal documents, usually those involving the transfer of property or creation of rights.\n\nLegal Provision:\nIndian Stamp Act, 1899.\n\nEffect of Non-payment:\n1. The document is not admissible as evidence in court.\n2. The court can 'impound' the document until the duty plus penalty is paid.\n\nConclusion:\nPaying correct stamp duty is essential for the legal validity and enforceability of any agreement."
+  },
+  {
+    "instruction": "What is 'Maritime Law' (Admiralty Jurisdiction) in India?",
+    "output": "Answer:\nMaritime law deals with disputes related to navigation, shipping, and crimes committed on high seas.\n\nLegal Provision:\nAdmiralty (Jurisdiction and Settlement of Maritime Claims) Act, 2017.\n\nScope:\n1. Arrest of ships for unpaid dues.\n2. Damage caused by a ship.\n3. Salvage operations and maritime liens.\n\nConclusion:\nIt provides a specialized legal framework for the shipping industry and international trade via sea."
+  },
+  {
+    "instruction": "What is the 'Victim Compensation Scheme'?",
+    "output": "Answer:\nThis scheme provides financial assistance to victims or their dependents who have suffered loss or injury as a result of a crime.\n\nLegal Provision:\nSection 357A CrPC (Now Section 396 BNSS).\n\nApplicability:\n1. Acid attack victims.\n2. Victims of rape.\n3. Rehabilitation of children affected by crime.\n\nConclusion:\nIt shifts the focus of criminal law from just punishing the offender to rehabilitating the victim."
+  },
+  {
+    "instruction": "Explain 'Corporate Social Responsibility' (CSR) rules.",
+    "output": "Answer:\nCSR is a mandatory requirement for large companies to spend a portion of their profits on social development activities.\n\nLegal Provision:\nSection 135 of the Companies Act, 2013.\n\nEligibility:\nCompanies with a Net Worth of ₹500cr+, Turnover of ₹1000cr+, or Net Profit of ₹5cr+.\n\nRequirement:\nSpend at least 2% of average net profits of the preceding 3 years on CSR activities (Education, Health, Environment, etc.).\n\nConclusion:\nCSR integrates social and environmental concerns into the business operations of large corporations."
+  }
+]
